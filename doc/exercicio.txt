@@ -1,0 +1,12 @@
+Parte 1 - Teste Mobile com Robot Framework
+Utilize o Robot Framework, com a AppiumLibrary. e o alvo será a calculadora do smartphone
+
+A maioria das imagens nos emuladores não possui uma calculadora, nesse caso sugerirmos esta do Google que pode ser baixada no site APKPure:
+https://d.apkpure.com/b/APK/com.google.android.calculator?versionCode=84000598&nc=&sv=23
+
+Crie scripts que realize a:
+
+Soma com 2 números
+Subtração com 2 números
+Multiplicação com 2 números
+Divisão com 2 números
